@@ -1,0 +1,6 @@
+[project]
+name = "puppy-learn"
+version = "1.1.0"
+description = "小狗学习平台：自写课程、练习判题、进度与错题本（无广告/无会员）"
+requires-python = ">=3.9"
+dependencies = []
